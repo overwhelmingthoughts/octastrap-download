@@ -1,2 +1,3 @@
-# octastrap-download
-Octastrap downloads
+# Octastrap
+
+The current version. It needs a key from @throat on Octane.
